@@ -6,7 +6,7 @@ K A R A N   G O R A N I Y A
 
 **Blockchain Engineer · Sui Move · Rust · Web3 Infrastructure**
 
-[![Twitter](https://img.shields.io/badge/Twitter-000000?style=flat&logo=x&logoColor=white)](https://twitter.com/GORANIAKARAN)
+[![Twitter](https://img.shields.io/badge/Twitter-000000?style=flat&logo=x&logoColor=white)](https://x.com/karangoraniya)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-000000?style=flat&logo=linkedin&logoColor=white)](https://linkedin.com/in/KaranGoraniya)
 
 </div>
